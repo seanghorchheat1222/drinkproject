@@ -1,0 +1,49 @@
+<div class="banner">
+<img src="../../../assets/images/banner.png">
+<div class="title container">
+  <h1>PLEASE ENJOY YOUR DRINK!</h1>
+</div>
+</div>
+<div class="container mt-4 mb-4">
+
+<div class="mt-5">
+ <p>Get Your Drink Here!</p> 
+</div>
+
+<div class="row">
+ 
+<div *ngFor="let drink of drinks" class="col-lg-3 col-md-4 col-sm-6 col-12 mb-2 mt-2">
+<div class="cards">
+<div class="imgcard">
+<img [src]="drink.imageUrl">
+</div>
+<div class="contextcards">
+<p>{{drink.drinkName}}</p>
+<h6>${{drink.price}}</h6>
+<div class="groupbuttoncards">
+<div class="btnView" (click)="onViewDrink(drink.id!)">
+  <svg width="24" height="24" viewBox="0 0 33 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.125 0C8.79545 0 2.53602 4.5095 0 10.875C2.53602 17.2405 8.79545 21.75 16.125 21.75C23.4545 21.75 29.714 17.2405 32.25 10.875C29.714 4.5095 23.4545 0 16.125 0ZM16.125 18.125C12.0791 18.125 8.79545 14.877 8.79545 10.875C8.79545 6.873 12.0791 3.625 16.125 3.625C20.1709 3.625 23.4545 6.873 23.4545 10.875C23.4545 14.877 20.1709 18.125 16.125 18.125ZM16.125 6.525C13.6916 6.525 11.7273 8.468 11.7273 10.875C11.7273 13.282 13.6916 15.225 16.125 15.225C18.5584 15.225 20.5227 13.282 20.5227 10.875C20.5227 8.468 18.5584 6.525 16.125 6.525Z" fill="#D7BD99"/>
+</svg>
+</div>
+<div class="btnCart" (click)="addtoCart(drink)">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="24" height="24" fill="url(#pattern0_37_21)"/>
+<defs>
+<pattern id="pattern0_37_21" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_37_21" transform="scale(0.0104167)"/>
+</pattern>
+<image id="image0_37_21" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAAEX0lEQVR4nO2dS4skRRDHU/EtioLgRRF8XHwc9KCfQNbHJ/CkiIoHr3odPQnKisOu0xE9s4wIKi6eBBe1I7oPDiI6Ptjpjpht0BFPrujgY3V1mbUke5iLyHRNVXdFVmb+IGBu/Y+IrKyMyKwc5zKZTCaTyWQymUzyCMGPSri9Z8Kwo4zFfiYM3xYLCxdaa48CJTw3LeD/m4Q+PmytPQqU4e8qCVDC9621R4Ew/lXpCSD4Z/RR5zZr/a1HCP+s9ARMkoAvWetvPcr4R9UE+Jf2+nt4hbUPrUYZzlROwCQJ3cesfWg1Svh7rQQwfmHtQ6v5arB6zcmPl67ds/9OKSPC52omKC4j3BaCd4eD5VsbSdDmAK8TgrPmjnNoBj+PGW9pJAnK+Lq9wxicCcE7jSTgFHXutXZWw7SfXFMI4ecBOFwkmwC/3AzA4SIsg7cbS8D3nxy+3Gfc3mkMwoTx/Ki3dLdrEiF42dpxDcdWXNOc6i3d7DMfgPOFpfn+2cYHr93oLPBtaOsAqL0976zwGzEBBKCwM/hB11auMktAURQXKOPYPhBoYkL4hLNGGZ5NMvgMMhgsXGQdf+ebdrX2EbidttmDB1wopNYfEgJ2ISGE9yQTfMbz3l8XGsLwWSKj/5gLkRT6Q2JZdE1jfGLx0snJugACpTEWXWXwR1OiHf2Mp02LrjKMeOWmMudJ22jC3SddG4ixPyShFF1lGHHnIeuA6Yxtk/BB1xZi6w8JY9+1jVj6QxJq0ZVKf0hCLbrKIAyr7Q4+hlt0lcFvUlsHUWsZvODaTlv7Q8J4enxi8WrXdqSHj1oHU6tYH55yMdDG/pC0qegqgzIuWwdVD2C+kHSxcJKWr598cxxAYDXUA1bzRAnfCiCoRSkj/DSqb9y03z1kHlQu94mtnya3BquXuVjwh3eF8Ztgg874izJ+qYxHh9S53cWGEr44feTh1tcfvnGltdbokMHSnWXunJB8v8Ts8bemCOFaidH/prXWKFHGx0usNrb98tRl5jL6t5Ip80Nj1Mf7Skw9a/lypzmhBE9PmXrO+Rf0vH4/eaZvQ8IRa41RI9x5xLrA0jmbC5kUTki70FHGkXWQNOUECOEz1kHSlBOwWwsAWwdKU02AZzzo3iCEah0sTTUBezdvxXhI17UNoc79vvGmBN9VvhSWwzHreGYymUwmUxrt4V1CuKgEw91beeGM/1sYXg2hMxq6vppHEnFpvwudZPdjvqPD48cvyfpm7Rxjv+zSTgi4SSdD11cbYewcfI0Nje0VhK6v/pxa4R45YdgZcfeO1PXVZvJCq1ppErySuj7b/QDCjdT1mf7/ASH4LXV9tfEiKzvI+Gvq+qJ/xDVwfbXxFWRlBxkPp66vNr58r3JdjTDsNHFOP3R9M8GX7wd/weFi1jcjfNmuhFTeQeitr+PFWd+snWQ4st/jLgw7fmRZOBe6vpnhy3dfQfoVxGQNvmsb/oU2DGBODV1fJpPJZDKZTCaTcdHxL9ZJNfUkFbQ6AAAAAElFTkSuQmCC"/>
+</defs>
+</svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="addtocart-alert" *ngIf="isAddtocartalert">
+<p>Item Add to cart!</p>
+</div>
+

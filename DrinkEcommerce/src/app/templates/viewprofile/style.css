@@ -1,0 +1,54 @@
+:root{
+  color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  color: #D7BD99;
+  color: #CF1E1E;
+  color: #43A308;
+  
+}
+
+.profile{
+  background-color: rgb(255, 255, 255);
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+}
+
+.input-field input{
+  border: none;
+  border-radius: 10px;
+  height: 40px;
+  outline: none;
+  padding: 0.5rem;
+}
+
+.input-field input::placeholder{
+  color: rgb(0, 0, 0, 0, 0.5)
+}
+
+.btn-Edit{
+  background-color: #D7BD99;
+  color: rgb(255, 255, 255);
+  border: none;
+  height: 35px;
+  width: 120px;
+  border-radius: 10px;
+}
+
+.btn-Cancel{
+  background-color: #CF1E1E;
+  color: rgb(255, 255, 255);
+  border: none;
+  height: 35px;
+  width: 120px;
+  border-radius: 10px;
+}
+
+.btn-Update{
+  background-color: #43A308;
+  color: rgb(255, 255, 255);
+  border: none;
+  height: 35px;
+  width: 120px;
+  border-radius: 10px;
+}

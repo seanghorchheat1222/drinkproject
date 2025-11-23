@@ -1,0 +1,89 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\00bd9ff5-2909-41b9-a371-da2b0997082a.png",
+      "PackagePath": "staticwebassets\\images\\00bd9ff5-2909-41b9-a371-da2b0997082a.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\1b6c7bb0-0683-433d-a494-32348eb13db6.png",
+      "PackagePath": "staticwebassets\\images\\1b6c7bb0-0683-433d-a494-32348eb13db6.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png",
+      "PackagePath": "staticwebassets\\images\\25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png",
+      "PackagePath": "staticwebassets\\images\\26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\30dbb361-e145-44e3-bb25-ab88c4b4f27f.png",
+      "PackagePath": "staticwebassets\\images\\30dbb361-e145-44e3-bb25-ab88c4b4f27f.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png",
+      "PackagePath": "staticwebassets\\images\\49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\527a88b4-5183-45a0-8680-d362023b6f97.png",
+      "PackagePath": "staticwebassets\\images\\527a88b4-5183-45a0-8680-d362023b6f97.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\54939d80-9c5d-4f58-85b8-81831ecb1f40.png",
+      "PackagePath": "staticwebassets\\images\\54939d80-9c5d-4f58-85b8-81831ecb1f40.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\6078beef-0411-4f79-8618-20d9e1da06f4.png",
+      "PackagePath": "staticwebassets\\images\\6078beef-0411-4f79-8618-20d9e1da06f4.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\77cc8961-08ea-40d9-925e-fcb403f53c68.png",
+      "PackagePath": "staticwebassets\\images\\77cc8961-08ea-40d9-925e-fcb403f53c68.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\7967b5af-a783-4955-a14e-f0b965dd8cb1.png",
+      "PackagePath": "staticwebassets\\images\\7967b5af-a783-4955-a14e-f0b965dd8cb1.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\8543936d-d2d4-4fbc-aa86-1653441cc705.png",
+      "PackagePath": "staticwebassets\\images\\8543936d-d2d4-4fbc-aa86-1653441cc705.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\9fb0e0c4-6251-42c5-ba4b-64957198c908.png",
+      "PackagePath": "staticwebassets\\images\\9fb0e0c4-6251-42c5-ba4b-64957198c908.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png",
+      "PackagePath": "staticwebassets\\images\\ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png",
+      "PackagePath": "staticwebassets\\images\\d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png"
+    },
+    {
+      "Id": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png",
+      "PackagePath": "staticwebassets\\images\\f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.DrinkEndpoint.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.DrinkEndpoint.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.DrinkEndpoint.props",
+      "PackagePath": "build\\DrinkEndpoint.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.DrinkEndpoint.props",
+      "PackagePath": "buildMultiTargeting\\DrinkEndpoint.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.DrinkEndpoint.props",
+      "PackagePath": "buildTransitive\\DrinkEndpoint.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,31 @@
+<header>
+  <div class="container">
+  <div class="logoimg">
+    <img src="../../assets/images/logo.png">
+  </div>
+  </div>
+</header>
+<div class="layoutflex">
+ <div class="leftbar" [ngClass]="{'active' : isMenu}">
+    <div class="menu" (click)="menuToggle()" [ngClass]="{'active' : isMenu}">
+       <span></span>
+       <span></span>
+       <span></span>
+    </div>
+
+    <div class="leftbarmenu">
+       <div routerLinkActive="active" routerLink="/dashboard">
+        <p>Dashboard</p>
+       </div>
+       <div routerLinkActive="active" routerLink="/viewdrink">
+        <p>Viewdrink</p>
+       </div>
+       <div routerLinkActive="active" routerLink="/adddrink" (click)="addNewDrink()">
+        <p>Adddrink</p>
+       </div>
+    </div>
+ </div>
+ <div class="maincontent pt-3">
+  <router-outlet></router-outlet>
+ </div>
+</div>

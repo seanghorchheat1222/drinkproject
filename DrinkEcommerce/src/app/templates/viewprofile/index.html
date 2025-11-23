@@ -1,0 +1,66 @@
+
+<div style="height: 100vh;">
+<div class="container">
+  <div class="row content">
+    <div class=" mb-3 mt-3">
+      <div class="d-flex justify-content-center">
+      <div class="profile">
+      <img>
+    </div>
+      </div>
+    <div class="text-center">
+      <p>{{userData.username}}</p>
+    </div>
+    </div>
+   
+   <div  class="col-12 input-field mb-2">
+    <label>
+      username
+    </label>
+    <input [(ngModel)]="userData.username" class="col-12">
+   </div>
+
+      <div  class="col-lg-6 col-md-6 input-field mb-2">
+    <label>
+      phone
+    </label>
+    <input [(ngModel)]="userData.phone" class="col-12">
+   </div>
+
+      <div  class="col-lg-6 col-md-6 input-field mb-2">
+    <label>
+      email
+    </label>
+    <input placeholder="email required" class="col-12">
+   </div>
+
+      <div  class="col-12 input-field mb-2">
+    <label>
+      location
+    </label>
+    <input  [(ngModel)]="userData.location" class="col-12">
+   </div>
+   
+
+   <div class="col-6 mt-3">
+    <p>Forget Password?</p>
+   </div>
+
+   <div class="col-6 d-flex justify-content-end gap-3 mt-3">
+    <button *ngIf="isEdit" (click)="isOnEdit()" class="btn-Edit">
+      Edit Profile
+    </button>
+    
+    <button *ngIf="!isEdit" (click)="isOnCanel()" class="btn-Cancel">
+      Cancel Edit
+    </button>
+    
+    <button *ngIf="!isEdit" (click)="isOnUpdate()" class="btn-Update">
+    Update Profile
+    </button>
+
+   </div>
+
+  </div>
+</div>
+</div>

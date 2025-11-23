@@ -1,0 +1,62 @@
+<div class="container mt-4 mb-4" style="height: 75vh;">
+<button routerLink="/" class="btnBack" >Back</button>
+
+<div class="cards" >
+<div class="row">
+  <div class="col-12 col-lg-6 col-md-6">
+    <div class="detailimg">
+     <img [src]="viewDrink?.imageUrl">
+    </div>
+  </div>
+  <div class="col-12 col-lg-6 col-md-6">
+    <div class="detailcontext">
+    <p>{{viewDrink?.drinkName}}</p>
+    <h6>${{viewDrink?.price}}</h6>
+    <p>{{viewDrink?.description}}</p>
+    </div>
+   
+    <div class="groupbuttondetail">
+   <div class="btnQuantity" >
+    <button class="btnPrev">
+    <div  (click)="prevQuantity()">
+        <svg width="16" height="25" viewBox="0 0 16 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.1287 21.6213L5.77789 12.25L15.1287 2.87875L12.25 0L-2.67029e-05 12.25L12.25 24.5L15.1287 21.6213Z" fill="#D7BD99"/>
+</svg>
+      </div>
+    </button>
+  
+      <div class="lblQuantity">
+      <p>{{quantity}}</p>
+      </div>
+
+      <button class="btnNext" >
+  <div (click)="nextQuantity()">
+<svg width="16" height="25" viewBox="0 0 16 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 21.6213L9.35083 12.25L0 2.87875L2.87875 0L15.1287 12.25L2.87875 24.5L0 21.6213Z" fill="#D7BD99"/>
+</svg>
+
+      </div>
+      </button>
+    
+    </div>
+
+
+    <button class="btnCart" (click)="addtoCart()">
+      <svg width="91" height="38" viewBox="0 0 91 38" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="91" height="38" fill="url(#pattern0_37_438)"/>
+<defs>
+<pattern id="pattern0_37_438" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_37_438" transform="matrix(0.00434982 0 0 0.0104167 0.291209 0)"/>
+</pattern>
+<image id="image0_37_438" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAAEX0lEQVR4nO2dS4skRRDHU/EtioLgRRF8XHwc9KCfQNbHJ/CkiIoHr3odPQnKisOu0xE9s4wIKi6eBBe1I7oPDiI6Ptjpjpht0BFPrujgY3V1mbUke5iLyHRNVXdFVmb+IGBu/Y+IrKyMyKwc5zKZTCaTyWQymUzyCMGPSri9Z8Kwo4zFfiYM3xYLCxdaa48CJTw3LeD/m4Q+PmytPQqU4e8qCVDC9621R4Ew/lXpCSD4Z/RR5zZr/a1HCP+s9ARMkoAvWetvPcr4R9UE+Jf2+nt4hbUPrUYZzlROwCQJ3cesfWg1Svh7rQQwfmHtQ6v5arB6zcmPl67ds/9OKSPC52omKC4j3BaCd4eD5VsbSdDmAK8TgrPmjnNoBj+PGW9pJAnK+Lq9wxicCcE7jSTgFHXutXZWw7SfXFMI4ecBOFwkmwC/3AzA4SIsg7cbS8D3nxy+3Gfc3mkMwoTx/Ki3dLdrEiF42dpxDcdWXNOc6i3d7DMfgPOFpfn+2cYHr93oLPBtaOsAqL0976zwGzEBBKCwM/hB11auMktAURQXKOPYPhBoYkL4hLNGGZ5NMvgMMhgsXGQdf+ebdrX2EbidttmDB1wopNYfEgJ2ISGE9yQTfMbz3l8XGsLwWSKj/5gLkRT6Q2JZdE1jfGLx0snJugACpTEWXWXwR1OiHf2Mp02LrjKMeOWmMudJ22jC3SddG4ixPyShFF1lGHHnIeuA6Yxtk/BB1xZi6w8JY9+1jVj6QxJq0ZVKf0hCLbrKIAyr7Q4+hlt0lcFvUlsHUWsZvODaTlv7Q8J4enxi8WrXdqSHj1oHU6tYH55yMdDG/pC0qegqgzIuWwdVD2C+kHSxcJKWr598cxxAYDXUA1bzRAnfCiCoRSkj/DSqb9y03z1kHlQu94mtnya3BquXuVjwh3eF8Ztgg874izJ+qYxHh9S53cWGEr44feTh1tcfvnGltdbokMHSnWXunJB8v8Ts8bemCOFaidH/prXWKFHGx0usNrb98tRl5jL6t5Ip80Nj1Mf7Skw9a/lypzmhBE9PmXrO+Rf0vH4/eaZvQ8IRa41RI9x5xLrA0jmbC5kUTki70FHGkXWQNOUECOEz1kHSlBOwWwsAWwdKU02AZzzo3iCEah0sTTUBezdvxXhI17UNoc79vvGmBN9VvhSWwzHreGYymUwmUxrt4V1CuKgEw91beeGM/1sYXg2hMxq6vppHEnFpvwudZPdjvqPD48cvyfpm7Rxjv+zSTgi4SSdD11cbYewcfI0Nje0VhK6v/pxa4R45YdgZcfeO1PXVZvJCq1ppErySuj7b/QDCjdT1mf7/ASH4LXV9tfEiKzvI+Gvq+qJ/xDVwfbXxFWRlBxkPp66vNr58r3JdjTDsNHFOP3R9M8GX7wd/weFi1jcjfNmuhFTeQeitr+PFWd+snWQ4st/jLgw7fmRZOBe6vpnhy3dfQfoVxGQNvmsb/oU2DGBODV1fJpPJZDKZTCaTcdHxL9ZJNfUkFbQ6AAAAAElFTkSuQmCC"/>
+</defs>
+</svg>
+
+    </button>
+    </div>
+
+  </div>
+</div>
+</div>
+
+</div>

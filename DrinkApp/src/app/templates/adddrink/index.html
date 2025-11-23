@@ -1,0 +1,50 @@
+<div class="container">
+  <div class="formbg">
+   <form class="row">
+    <div class="col-lg-12">
+     <div class="inputfield">
+      <label>Drink Name</label>
+      <input  [(ngModel)]="newDrink.drinkName" name="name" class="col-12">
+    </div>
+    </div>
+
+    <div class="col-lg-6 col-md-6 col-12">
+     <div class="inputfield">
+      <label>Price</label>
+      <input [(ngModel)]="newDrink.price" name="price" class="col-12">
+    </div>
+    </div>
+
+ <div class="col-lg-6 col-md-6 col-12">
+    <div class="inputimg">
+      <label>Image</label>
+      <div class="selectimg" [ngStyle]="{'background-image': selectImage ? 'url(' + selectImage + ')' : 'none'}">
+        <input class="col-12" type="file" accept="image/*" (change)="onFileSelected($event)">
+      </div>
+    </div>
+  </div>
+
+     <div class="col-12">
+     <div class="textareafield">
+      <label>Description</label>
+      <textarea [(ngModel)]="newDrink.description" name="description" class="col-12"></textarea>
+    </div>
+    </div>
+
+        <div class="col-12">
+     <div class="inputfield">
+      <label>Barcode</label>
+      <input [(ngModel)]="newDrink.barcode" name="barcode" class="col-12">
+    </div>
+    </div>
+     
+    <div class="col-lg-12 d-flex gap-2 justify-content-end">
+    <div class="btnAdd">
+   <button  (click)="setDrink()">Save</button >
+    </div>
+
+    </div>
+
+   </form>
+  </div>
+</div>

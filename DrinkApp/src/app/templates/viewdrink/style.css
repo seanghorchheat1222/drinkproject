@@ -1,0 +1,57 @@
+:root{
+  color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  color: #D7BD99
+}
+
+.bgtable{
+  height: 100vh;
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 1rem;
+}
+
+table{
+  width: 100%;
+}
+
+table thead tr th{
+ text-align: center;
+}
+
+table tbody{
+  border-top: 2px solid #D7BD99;  
+}
+
+table tbody tr td{
+ text-align: center;
+ margin: 0;
+
+}
+
+table tbody tr td img{
+  width: 100px;
+}
+
+.tablegroupbutton{
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.tablegroupbutton .btnEdit{
+  background-color: #FFBB5B;
+  border: none;
+  width: 70px;
+  color: rgb(255, 255, 255);
+  border-radius: 7px;
+}
+
+.tablegroupbutton .btnDelete{
+  background-color: #CF1E1E;
+  border: none;
+  width: 70px;
+  color: rgb(255, 255, 255);
+  border-radius: 7px;
+}
+

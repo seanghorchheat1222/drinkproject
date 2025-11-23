@@ -1,0 +1,100 @@
+<div class="container mt-4 mb-4">
+<div>
+<p>Your Cart</p>
+</div>
+
+<div class="row">
+  <div class="col-lg-8 col-md-8 col-12 mymaincart">
+  <div *ngFor="let cartItem of cartItems" class="mycart">
+    <div class="cartitems">
+      <img [src]="cartItem.imageUrl">
+      <div class="cartitemscontext">
+       <p>{{cartItem.name}}</p>
+       <h6>${{cartItem.price}}</h6>
+      </div>
+      <div class="groupitemsbutton">
+        <div class="btnQuantity">
+          <button class="btnPrev">
+   <div  (click)="prevQuantity(cartItem)"><svg width="16" height="25" viewBox="0 0 16 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.1287 21.6213L5.77789 12.25L15.1287 2.87875L12.25 0L-2.67029e-05 12.25L12.25 24.5L15.1287 21.6213Z" fill="#D7BD99"/>
+</svg>
+</div>
+          </button>
+      
+        <div class="lblQuantity">
+          <p>{{cartItem.quantity}}</p>
+        </div>
+        <button  class="btnNext">    <div (click)="nextQuantity(cartItem)">
+          <svg width="16" height="25" viewBox="0 0 16 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 21.6213L9.35083 12.25L0 2.87875L2.87875 0L15.1287 12.25L2.87875 24.5L0 21.6213Z" fill="#D7BD99"/>
+</svg>
+        </div></button>
+    
+        </div>
+     <div class="btnRemovecart" (click)="removeCart(cartItem)">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="32" height="32" fill="url(#pattern0_37_170)"/>
+<defs>
+<pattern id="pattern0_37_170" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_37_170" transform="scale(0.0104167)"/>
+</pattern>
+<image id="image0_37_170" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAACpklEQVR4nO2asW7UQBCGp6EG8RSQjoYXAN6LEgmIoOF2lYLXgNwuqdFFoeBuhxR5BBQgZZAWLZJTkKDY3rFnvft/0nSOc/t99vl8ZyIAAAAAAAAAKAj29jl7GzPnhfY6WpYfEUFffkQEffmx2ggTyopLGG3/CKCNtgBGAH0JjADtDmmjLYARQF8CI0C7QwAAAAAAAACgjfaNEbd+46UtiBFAXxIjQL1DpaMtiBFAXxIjQL1DpaMtiBFAXxIjQL1DpaMtiBFAXxIjwPgJ3v4IbvUsePtZUNzJ7pN5wt58R4Bb5J+61eO0n7O1vSsU4WT74eB+2udu/e5RbgQqHQn5HQIRruR35Eag0pGSLxDhmnyJCFQ6kvIzIvxXfm4EKp2hC9qt7dM++/1y9P5ecHZza1BnN2nbPvtM/7v5ANzjaB1wJkjuq5kAUUjc5PJrDhAzBc4iv/YAcaTI2eS3ECAOuYim7YZs2+ci3nwAHngm9EHwrrqZAFEqgqT81gLE3AjS8lsMEMdGmEJ+qwHi0AhTyUeAniAA3oL0KEF+By7CivI78DFUUX4HbsQGTMBXEXnMdeSf4cu4m5lZfhT4WwRg/CAjh5L8OFcEKp2hC9rhR3lZhi4o4LEUWca8rwY8mCXHmEUxHk2UI0NWxMO5AmQLc+Y8XRwl7lqvwjq7+XvBdeY8d19UOlLSuNCh0tEWxAigL4kRoN6h0tEWxAigL4kRoN6h0tEWxK0HCM780pbEE03w9ieVDjuz1RbFU42zX6l02Jn9as8AZ15S6Wzdai9487vCo//y25F9QEsgOPu2vgBmn5bC8bG9w94eVnT0f0xroiWRXnDw5k06dRcs/jId+YuT/+81gb19nT5BsLMXC5B+kV5r8PbV6eHBQ21/AAAAAAAAAKqOPwjCH+BkDmBrAAAAAElFTkSuQmCC"/>
+</defs>
+</svg>
+      </div>
+      </div>
+    </div>
+
+    
+  </div>
+  </div>
+
+  <div class="col-lg-4 col-md-4 col-12">
+  <div class="mypayment">
+    <p>Your Order</p>
+   <span></span>
+
+   <div class="itemlist">
+    <div *ngFor="let cartItem of cartItems" class="detialitemlist">
+    <p>{{cartItem.name}}</p>
+    <p>${{cartItem.price}} x {{cartItem.quantity}}</p>
+    </div>
+   </div>
+   
+   <div class="maintotal">
+   <div class="itemtotal">
+    <div>
+    <p>Total</p>
+    </div>
+    <div>
+  <p>${{totalPrice}}</p>
+    </div>
+   </div>
+   
+
+   <button (click)="pay()" class="btnPay">
+   <div class="btnPays">
+    <p>Pay</p>
+ <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_37_236)">
+<path d="M42.75 31.5V13.5C42.75 11.025 40.725 9 38.25 9H6.75C4.275 9 2.25 11.025 2.25 13.5V31.5C2.25 33.975 4.275 36 6.75 36H38.25C40.725 36 42.75 33.975 42.75 31.5ZM22.5 29.25C18.765 29.25 15.75 26.235 15.75 22.5C15.75 18.765 18.765 15.75 22.5 15.75C26.235 15.75 29.25 18.765 29.25 22.5C29.25 26.235 26.235 29.25 22.5 29.25ZM51.75 15.75V40.5C51.75 42.975 49.725 45 47.25 45H9V40.5H47.25V15.75H51.75Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_37_236">
+<rect width="54" height="54" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+
+   </div>
+   </button>
+
+
+   </div>
+
+
+
+  </div>
+  </div>
+</div>
+</div>

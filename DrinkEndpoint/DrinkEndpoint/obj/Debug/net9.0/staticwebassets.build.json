@@ -1,0 +1,1670 @@
+{
+  "Version": 1,
+  "Hash": "nH0ZiW5G09U4NzpQhePYhX339hKfLYvCBzZr+wlYNaY=",
+  "Source": "DrinkEndpoint",
+  "BasePath": "_content/DrinkEndpoint",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "DrinkEndpoint\\wwwroot",
+      "Source": "DrinkEndpoint",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\00bd9ff5-2909-41b9-a371-da2b0997082a.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/00bd9ff5-2909-41b9-a371-da2b0997082a#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "wfbz41b1a2",
+      "Integrity": "rDwQGMKoboVq2lkRmC/Ct9hiMkGMr76cqrxsZ6jbGUY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\00bd9ff5-2909-41b9-a371-da2b0997082a.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\1b6c7bb0-0683-433d-a494-32348eb13db6.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/1b6c7bb0-0683-433d-a494-32348eb13db6#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rasg5cgpk4",
+      "Integrity": "vffKfA5ec73StRYJRHTkm+dcvfhcfvsg2vPlRvgaCNY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\1b6c7bb0-0683-433d-a494-32348eb13db6.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/25eed37b-ecac-4abc-b3e2-189fcb8f7a38#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "kq1tmhtlkz",
+      "Integrity": "9IeyQ/bsncuKETsycKT9JWmsuj+76CDMGlURcSERJDQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7sai0ckhnl",
+      "Integrity": "Fzen8Pxa3GBMjyhCnK3YK1/KKsQPUCdj1IQuuGe89g8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\30dbb361-e145-44e3-bb25-ab88c4b4f27f.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/30dbb361-e145-44e3-bb25-ab88c4b4f27f#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "85xwimo8rs",
+      "Integrity": "zFklqRFYUXEgIZPx9U3BEjtykELc4GXOX4e3ZQ8RFjw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\30dbb361-e145-44e3-bb25-ab88c4b4f27f.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n46wuihqi7",
+      "Integrity": "B90XrnmCwX0Zu+Zgp+ctr0eC4MBdUhB66J3G55NlMQU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\527a88b4-5183-45a0-8680-d362023b6f97.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/527a88b4-5183-45a0-8680-d362023b6f97#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0rlvdt9c0q",
+      "Integrity": "3NDilgyby5kjzA3A1ElEpy7nU8hSg3dA6wt5vby93Zs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\527a88b4-5183-45a0-8680-d362023b6f97.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\54939d80-9c5d-4f58-85b8-81831ecb1f40.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/54939d80-9c5d-4f58-85b8-81831ecb1f40#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "f5ap3gzwwg",
+      "Integrity": "o1JgbtFut45UygTiVDOWDI2qTeo0CS4ac7kH7SVkN2k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\54939d80-9c5d-4f58-85b8-81831ecb1f40.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\6078beef-0411-4f79-8618-20d9e1da06f4.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/6078beef-0411-4f79-8618-20d9e1da06f4#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "mk5bw4c825",
+      "Integrity": "Cp/8rFcVb1yAtCuOUv+JuDjgnW8t03iH5pltZwBmm7o=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\6078beef-0411-4f79-8618-20d9e1da06f4.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\77cc8961-08ea-40d9-925e-fcb403f53c68.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/77cc8961-08ea-40d9-925e-fcb403f53c68#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "k71pllvsd8",
+      "Integrity": "oJQlRPZ4KA/XV2r9y2MpWyxWu/y4IZcE8zUxVSGDcjY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\77cc8961-08ea-40d9-925e-fcb403f53c68.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\7967b5af-a783-4955-a14e-f0b965dd8cb1.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/7967b5af-a783-4955-a14e-f0b965dd8cb1#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ho30kxug6i",
+      "Integrity": "X1UK3sX4VYGYqivf+SAhLSXy9/PXx7dNFXYs5yyRX/o=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\7967b5af-a783-4955-a14e-f0b965dd8cb1.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\8543936d-d2d4-4fbc-aa86-1653441cc705.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/8543936d-d2d4-4fbc-aa86-1653441cc705#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "c2n41gclho",
+      "Integrity": "PNFX+KNZqyLpkRi9wqBjmdCpZzVMe9eAehC2XuDiRUE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\8543936d-d2d4-4fbc-aa86-1653441cc705.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\9fb0e0c4-6251-42c5-ba4b-64957198c908.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/9fb0e0c4-6251-42c5-ba4b-64957198c908#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jz3uq8l2uu",
+      "Integrity": "r7kTWgukqLZpe9fPtPR54NSKvyluc6RrVfi+g5iUdKU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\9fb0e0c4-6251-42c5-ba4b-64957198c908.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1hwrn121he",
+      "Integrity": "JVixOlKGNq0R1PP2r0Y+b1M3gI97c1DZUls5ut13voI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jczna26gyf",
+      "Integrity": "swTz4GLEPA4PqScXSt3hIjUAzD87YX5LPuYWuOPP5YE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png"
+    },
+    {
+      "Identity": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png",
+      "SourceId": "DrinkEndpoint",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\",
+      "BasePath": "_content/DrinkEndpoint",
+      "RelativePath": "images/f027abc2-ae8d-4b05-9eb7-56ee4a1e354c#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fkx4z1r9g6",
+      "Integrity": "EebRtXwZhUes7pTLj07PuilWRdatzMWs0h5Pn3BNqsw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/00bd9ff5-2909-41b9-a371-da2b0997082a.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\00bd9ff5-2909-41b9-a371-da2b0997082a.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "263091"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rDwQGMKoboVq2lkRmC/Ct9hiMkGMr76cqrxsZ6jbGUY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:29:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rDwQGMKoboVq2lkRmC/Ct9hiMkGMr76cqrxsZ6jbGUY="
+        }
+      ]
+    },
+    {
+      "Route": "images/00bd9ff5-2909-41b9-a371-da2b0997082a.wfbz41b1a2.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\00bd9ff5-2909-41b9-a371-da2b0997082a.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "263091"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rDwQGMKoboVq2lkRmC/Ct9hiMkGMr76cqrxsZ6jbGUY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:29:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wfbz41b1a2"
+        },
+        {
+          "Name": "label",
+          "Value": "images/00bd9ff5-2909-41b9-a371-da2b0997082a.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rDwQGMKoboVq2lkRmC/Ct9hiMkGMr76cqrxsZ6jbGUY="
+        }
+      ]
+    },
+    {
+      "Route": "images/1b6c7bb0-0683-433d-a494-32348eb13db6.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\1b6c7bb0-0683-433d-a494-32348eb13db6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "415473"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vffKfA5ec73StRYJRHTkm+dcvfhcfvsg2vPlRvgaCNY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:40:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vffKfA5ec73StRYJRHTkm+dcvfhcfvsg2vPlRvgaCNY="
+        }
+      ]
+    },
+    {
+      "Route": "images/1b6c7bb0-0683-433d-a494-32348eb13db6.rasg5cgpk4.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\1b6c7bb0-0683-433d-a494-32348eb13db6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "415473"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vffKfA5ec73StRYJRHTkm+dcvfhcfvsg2vPlRvgaCNY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:40:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rasg5cgpk4"
+        },
+        {
+          "Name": "label",
+          "Value": "images/1b6c7bb0-0683-433d-a494-32348eb13db6.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vffKfA5ec73StRYJRHTkm+dcvfhcfvsg2vPlRvgaCNY="
+        }
+      ]
+    },
+    {
+      "Route": "images/25eed37b-ecac-4abc-b3e2-189fcb8f7a38.kq1tmhtlkz.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9IeyQ/bsncuKETsycKT9JWmsuj+76CDMGlURcSERJDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:42:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kq1tmhtlkz"
+        },
+        {
+          "Name": "label",
+          "Value": "images/25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9IeyQ/bsncuKETsycKT9JWmsuj+76CDMGlURcSERJDQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\25eed37b-ecac-4abc-b3e2-189fcb8f7a38.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9IeyQ/bsncuKETsycKT9JWmsuj+76CDMGlURcSERJDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:42:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9IeyQ/bsncuKETsycKT9JWmsuj+76CDMGlURcSERJDQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.7sai0ckhnl.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "631932"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fzen8Pxa3GBMjyhCnK3YK1/KKsQPUCdj1IQuuGe89g8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:34:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7sai0ckhnl"
+        },
+        {
+          "Name": "label",
+          "Value": "images/26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fzen8Pxa3GBMjyhCnK3YK1/KKsQPUCdj1IQuuGe89g8="
+        }
+      ]
+    },
+    {
+      "Route": "images/26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\26d1ba1a-a8ff-4c0b-a21a-b2d9380e5463.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "631932"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fzen8Pxa3GBMjyhCnK3YK1/KKsQPUCdj1IQuuGe89g8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:34:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fzen8Pxa3GBMjyhCnK3YK1/KKsQPUCdj1IQuuGe89g8="
+        }
+      ]
+    },
+    {
+      "Route": "images/30dbb361-e145-44e3-bb25-ab88c4b4f27f.85xwimo8rs.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\30dbb361-e145-44e3-bb25-ab88c4b4f27f.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "199248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zFklqRFYUXEgIZPx9U3BEjtykELc4GXOX4e3ZQ8RFjw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:37:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "85xwimo8rs"
+        },
+        {
+          "Name": "label",
+          "Value": "images/30dbb361-e145-44e3-bb25-ab88c4b4f27f.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zFklqRFYUXEgIZPx9U3BEjtykELc4GXOX4e3ZQ8RFjw="
+        }
+      ]
+    },
+    {
+      "Route": "images/30dbb361-e145-44e3-bb25-ab88c4b4f27f.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\30dbb361-e145-44e3-bb25-ab88c4b4f27f.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "199248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zFklqRFYUXEgIZPx9U3BEjtykELc4GXOX4e3ZQ8RFjw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:37:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zFklqRFYUXEgIZPx9U3BEjtykELc4GXOX4e3ZQ8RFjw="
+        }
+      ]
+    },
+    {
+      "Route": "images/49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.n46wuihqi7.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "526976"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B90XrnmCwX0Zu+Zgp+ctr0eC4MBdUhB66J3G55NlMQU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:31:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n46wuihqi7"
+        },
+        {
+          "Name": "label",
+          "Value": "images/49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-B90XrnmCwX0Zu+Zgp+ctr0eC4MBdUhB66J3G55NlMQU="
+        }
+      ]
+    },
+    {
+      "Route": "images/49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\49e506c7-a9a9-40a5-9ecc-4c9b9b7eef50.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "526976"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B90XrnmCwX0Zu+Zgp+ctr0eC4MBdUhB66J3G55NlMQU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:31:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-B90XrnmCwX0Zu+Zgp+ctr0eC4MBdUhB66J3G55NlMQU="
+        }
+      ]
+    },
+    {
+      "Route": "images/527a88b4-5183-45a0-8680-d362023b6f97.0rlvdt9c0q.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\527a88b4-5183-45a0-8680-d362023b6f97.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "905870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3NDilgyby5kjzA3A1ElEpy7nU8hSg3dA6wt5vby93Zs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:37:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0rlvdt9c0q"
+        },
+        {
+          "Name": "label",
+          "Value": "images/527a88b4-5183-45a0-8680-d362023b6f97.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3NDilgyby5kjzA3A1ElEpy7nU8hSg3dA6wt5vby93Zs="
+        }
+      ]
+    },
+    {
+      "Route": "images/527a88b4-5183-45a0-8680-d362023b6f97.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\527a88b4-5183-45a0-8680-d362023b6f97.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "905870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3NDilgyby5kjzA3A1ElEpy7nU8hSg3dA6wt5vby93Zs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:37:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3NDilgyby5kjzA3A1ElEpy7nU8hSg3dA6wt5vby93Zs="
+        }
+      ]
+    },
+    {
+      "Route": "images/54939d80-9c5d-4f58-85b8-81831ecb1f40.f5ap3gzwwg.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\54939d80-9c5d-4f58-85b8-81831ecb1f40.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371472"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o1JgbtFut45UygTiVDOWDI2qTeo0CS4ac7kH7SVkN2k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "f5ap3gzwwg"
+        },
+        {
+          "Name": "label",
+          "Value": "images/54939d80-9c5d-4f58-85b8-81831ecb1f40.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o1JgbtFut45UygTiVDOWDI2qTeo0CS4ac7kH7SVkN2k="
+        }
+      ]
+    },
+    {
+      "Route": "images/54939d80-9c5d-4f58-85b8-81831ecb1f40.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\54939d80-9c5d-4f58-85b8-81831ecb1f40.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "371472"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o1JgbtFut45UygTiVDOWDI2qTeo0CS4ac7kH7SVkN2k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:41:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o1JgbtFut45UygTiVDOWDI2qTeo0CS4ac7kH7SVkN2k="
+        }
+      ]
+    },
+    {
+      "Route": "images/6078beef-0411-4f79-8618-20d9e1da06f4.mk5bw4c825.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\6078beef-0411-4f79-8618-20d9e1da06f4.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "538432"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Cp/8rFcVb1yAtCuOUv+JuDjgnW8t03iH5pltZwBmm7o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:36:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mk5bw4c825"
+        },
+        {
+          "Name": "label",
+          "Value": "images/6078beef-0411-4f79-8618-20d9e1da06f4.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Cp/8rFcVb1yAtCuOUv+JuDjgnW8t03iH5pltZwBmm7o="
+        }
+      ]
+    },
+    {
+      "Route": "images/6078beef-0411-4f79-8618-20d9e1da06f4.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\6078beef-0411-4f79-8618-20d9e1da06f4.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "538432"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Cp/8rFcVb1yAtCuOUv+JuDjgnW8t03iH5pltZwBmm7o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:36:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Cp/8rFcVb1yAtCuOUv+JuDjgnW8t03iH5pltZwBmm7o="
+        }
+      ]
+    },
+    {
+      "Route": "images/77cc8961-08ea-40d9-925e-fcb403f53c68.k71pllvsd8.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\77cc8961-08ea-40d9-925e-fcb403f53c68.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "627951"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oJQlRPZ4KA/XV2r9y2MpWyxWu/y4IZcE8zUxVSGDcjY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:34:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "k71pllvsd8"
+        },
+        {
+          "Name": "label",
+          "Value": "images/77cc8961-08ea-40d9-925e-fcb403f53c68.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oJQlRPZ4KA/XV2r9y2MpWyxWu/y4IZcE8zUxVSGDcjY="
+        }
+      ]
+    },
+    {
+      "Route": "images/77cc8961-08ea-40d9-925e-fcb403f53c68.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\77cc8961-08ea-40d9-925e-fcb403f53c68.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "627951"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oJQlRPZ4KA/XV2r9y2MpWyxWu/y4IZcE8zUxVSGDcjY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:34:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oJQlRPZ4KA/XV2r9y2MpWyxWu/y4IZcE8zUxVSGDcjY="
+        }
+      ]
+    },
+    {
+      "Route": "images/7967b5af-a783-4955-a14e-f0b965dd8cb1.ho30kxug6i.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\7967b5af-a783-4955-a14e-f0b965dd8cb1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "696811"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X1UK3sX4VYGYqivf+SAhLSXy9/PXx7dNFXYs5yyRX/o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:30:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ho30kxug6i"
+        },
+        {
+          "Name": "label",
+          "Value": "images/7967b5af-a783-4955-a14e-f0b965dd8cb1.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-X1UK3sX4VYGYqivf+SAhLSXy9/PXx7dNFXYs5yyRX/o="
+        }
+      ]
+    },
+    {
+      "Route": "images/7967b5af-a783-4955-a14e-f0b965dd8cb1.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\7967b5af-a783-4955-a14e-f0b965dd8cb1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "696811"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X1UK3sX4VYGYqivf+SAhLSXy9/PXx7dNFXYs5yyRX/o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:30:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-X1UK3sX4VYGYqivf+SAhLSXy9/PXx7dNFXYs5yyRX/o="
+        }
+      ]
+    },
+    {
+      "Route": "images/8543936d-d2d4-4fbc-aa86-1653441cc705.c2n41gclho.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\8543936d-d2d4-4fbc-aa86-1653441cc705.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "317417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PNFX+KNZqyLpkRi9wqBjmdCpZzVMe9eAehC2XuDiRUE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:32:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c2n41gclho"
+        },
+        {
+          "Name": "label",
+          "Value": "images/8543936d-d2d4-4fbc-aa86-1653441cc705.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PNFX+KNZqyLpkRi9wqBjmdCpZzVMe9eAehC2XuDiRUE="
+        }
+      ]
+    },
+    {
+      "Route": "images/8543936d-d2d4-4fbc-aa86-1653441cc705.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\8543936d-d2d4-4fbc-aa86-1653441cc705.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "317417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PNFX+KNZqyLpkRi9wqBjmdCpZzVMe9eAehC2XuDiRUE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:32:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PNFX+KNZqyLpkRi9wqBjmdCpZzVMe9eAehC2XuDiRUE="
+        }
+      ]
+    },
+    {
+      "Route": "images/9fb0e0c4-6251-42c5-ba4b-64957198c908.jz3uq8l2uu.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\9fb0e0c4-6251-42c5-ba4b-64957198c908.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "467109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7kTWgukqLZpe9fPtPR54NSKvyluc6RrVfi+g5iUdKU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jz3uq8l2uu"
+        },
+        {
+          "Name": "label",
+          "Value": "images/9fb0e0c4-6251-42c5-ba4b-64957198c908.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-r7kTWgukqLZpe9fPtPR54NSKvyluc6RrVfi+g5iUdKU="
+        }
+      ]
+    },
+    {
+      "Route": "images/9fb0e0c4-6251-42c5-ba4b-64957198c908.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\9fb0e0c4-6251-42c5-ba4b-64957198c908.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "467109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7kTWgukqLZpe9fPtPR54NSKvyluc6RrVfi+g5iUdKU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-r7kTWgukqLZpe9fPtPR54NSKvyluc6RrVfi+g5iUdKU="
+        }
+      ]
+    },
+    {
+      "Route": "images/ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.1hwrn121he.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "292932"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JVixOlKGNq0R1PP2r0Y+b1M3gI97c1DZUls5ut13voI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:40:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1hwrn121he"
+        },
+        {
+          "Name": "label",
+          "Value": "images/ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JVixOlKGNq0R1PP2r0Y+b1M3gI97c1DZUls5ut13voI="
+        }
+      ]
+    },
+    {
+      "Route": "images/ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\ab5d3d69-2fba-499e-8c8b-4ae5fa149ae4.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "292932"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JVixOlKGNq0R1PP2r0Y+b1M3gI97c1DZUls5ut13voI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:40:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JVixOlKGNq0R1PP2r0Y+b1M3gI97c1DZUls5ut13voI="
+        }
+      ]
+    },
+    {
+      "Route": "images/d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.jczna26gyf.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "497717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"swTz4GLEPA4PqScXSt3hIjUAzD87YX5LPuYWuOPP5YE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:38:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jczna26gyf"
+        },
+        {
+          "Name": "label",
+          "Value": "images/d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-swTz4GLEPA4PqScXSt3hIjUAzD87YX5LPuYWuOPP5YE="
+        }
+      ]
+    },
+    {
+      "Route": "images/d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\d7d9de92-b4e9-4ee1-bb81-9ea5fce7a0f6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "497717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"swTz4GLEPA4PqScXSt3hIjUAzD87YX5LPuYWuOPP5YE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:38:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-swTz4GLEPA4PqScXSt3hIjUAzD87YX5LPuYWuOPP5YE="
+        }
+      ]
+    },
+    {
+      "Route": "images/f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.fkx4z1r9g6.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "643641"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EebRtXwZhUes7pTLj07PuilWRdatzMWs0h5Pn3BNqsw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:35:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fkx4z1r9g6"
+        },
+        {
+          "Name": "label",
+          "Value": "images/f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EebRtXwZhUes7pTLj07PuilWRdatzMWs0h5Pn3BNqsw="
+        }
+      ]
+    },
+    {
+      "Route": "images/f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png",
+      "AssetFile": "E:\\Project-Two\\enterprise-project\\drinkapp\\DrinkEndpoint\\DrinkEndpoint\\wwwroot\\images\\f027abc2-ae8d-4b05-9eb7-56ee4a1e354c.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "643641"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EebRtXwZhUes7pTLj07PuilWRdatzMWs0h5Pn3BNqsw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Nov 2025 14:35:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EebRtXwZhUes7pTLj07PuilWRdatzMWs0h5Pn3BNqsw="
+        }
+      ]
+    }
+  ]
+}

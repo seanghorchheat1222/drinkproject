@@ -1,0 +1,197 @@
+:root{
+ color: rgb(255, 255, 255);
+ color: rgb(0, 0, 0);
+ color: #D7BD99
+}
+
+header{
+  width: 100% !important;
+  height: 5rem;
+  background-color: rgb(255, 255, 255);
+  padding-top: 0.3rem;
+}
+
+header .logoimg{
+  width: 100px;
+}
+
+header .logoimg img{
+  width: 100%
+}
+
+.leftbar{
+  max-height: 100%;
+  width: 14rem ;
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  transition: all 0.5s ease;
+  left: 0;
+}
+
+.leftbar.active{
+  left: -180px;
+}
+
+.layoutflex{
+  display: flex;
+}
+
+.maincontent{
+  flex: 1;
+  transition: margin-left 0.5s ease;
+  margin-left: 0;
+}
+
+.leftbar.active ~ .maincontent{
+  margin-left: -180px;
+}
+
+.menu{
+  position: absolute;
+  right: 2%;
+  top: 1%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu span{
+  display: inline-block;
+  width: 30px;
+  height: 3px;
+  background-color: #D7BD99;
+  transition: all 0.5s ease;
+  border-radius: 100px;
+}
+
+
+.menu span:nth-child(1){
+ transform: rotate(45deg) translateY(5px);
+}
+
+.menu span:nth-child(2){
+ transform: rotate(-45deg) translateY(-5px);
+}
+
+.menu span:nth-child(3){
+ opacity: 0;
+}
+
+.menu.active span:nth-child(1){
+ transform: rotate(0deg) translateY(0);
+  width: 17px;
+  height: 3px;
+}
+
+.menu.active span:nth-child(2){
+  transform: rotate(0deg) translateY(0);
+  width: 22px;
+  height: 3px;
+}
+
+.menu.active span:nth-child(3){
+  width: 30px;
+  height: 3px;
+  opacity: 1;
+}
+
+@media screen and (max-width: 768.5px){
+.menu{
+  position: absolute;
+  right: 2%;
+  top: 1%;
+
+}
+
+  .leftbar{
+  max-height: 100%;
+  max-height: auto;
+  width: 10rem;
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  transition: all 0.5s ease;
+  left: -120px
+}
+
+.leftbar.active{
+  left: 0px
+}
+
+.maincontent{
+  flex: 1;
+  transition: margin-left 0.5s ease;
+  margin-left: -120px;
+}
+
+.leftbar.active ~ .maincontent{
+  margin-left: 0px;
+}
+
+.menu.active span:nth-child(1){
+  width: 30px;
+  height: 3px;
+ transform: rotate(45deg) translateY(5px);
+}
+
+.menu.active span:nth-child(2){
+  width: 30px;
+  height: 3px;
+ transform: rotate(-45deg) translateY(-5px);
+}
+
+.menu.active span:nth-child(3){
+ opacity: 0;
+}
+
+.menu span:nth-child(1){
+ transform: rotate(0deg) translateY(0);
+  width: 17px;
+  height: 3px;
+}
+
+.menu span:nth-child(2){
+  transform: rotate(0deg) translateY(0);
+  width: 22px;
+  height: 3px;
+}
+
+.menu span:nth-child(3){
+  width: 30px;
+  height: 3px;
+  opacity: 1;
+}
+
+.leftbarmenu{
+margin-top: 3rem;
+width: 10rem !important;
+display: flex;
+flex-direction: column;
+text-align: center;
+}
+
+}
+
+.leftbarmenu{
+margin-top: 3rem;
+width: 14rem;
+display: flex;
+flex-direction: column;
+text-align: center;
+}
+
+.leftbarmenu div{
+  height: 40px;
+  border: 1px solid #D7BD99;
+  padding-top: 0.3rem;
+  cursor: pointer;
+  color:#D7BD99
+}
+
+.leftbarmenu div.active{
+ background-color: #D7BD99;
+ color: rgb(255, 255, 255)
+}
+
+
+

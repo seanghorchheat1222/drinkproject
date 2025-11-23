@@ -1,0 +1,355 @@
+:root{
+ color: rgb(255, 255, 255);
+ color: rgb(0, 0, 0);
+ color: #D7BD99
+}
+
+header{
+  padding-top: 0.5rem;
+  background-color: rgb(255, 255, 255);
+}
+
+.logo{
+  width: 80px
+}
+
+.logo img{
+  width: 100%
+}
+
+nav ul{
+  display: flex;
+  gap: 2rem;
+}
+
+ul li{
+  list-style: none;
+}
+
+li svg{
+  width: 1.5rem
+}
+
+li:nth-child(2) svg{
+  margin-top: -1.1rem;
+}
+
+@media screen and (max-width: 578.5px) {
+  nav{
+    display: none
+  }
+
+  .hamburger{
+    display: flex !important;
+  }
+
+  li:nth-child(2) svg{
+  margin-top: 0;
+}
+}
+
+.hamburger{
+ display: none;
+ flex-direction: column;
+ gap: 0.2rem;
+ position: absolute;
+ top: 3%;
+ right: 2%;
+ z-index: 15;
+  cursor: pointer;
+}
+
+.hamburger span{
+  display: inline-block;
+  height: 4px;
+  width: 30px;
+  background-color: #D7BD99;
+  border-radius: 100px;
+  transition: all 0.5s ease;
+}
+
+.hamburger.active{
+  position: fixed;
+}
+
+.hamburger.active span:nth-child(1){
+  transform: rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2){
+  margin-top: -0.4rem;
+  transform: rotate(-45deg);
+}
+
+.hamburger.active span:nth-child(3){
+ opacity: 0;
+}
+
+.hamburgerbg{
+  position: fixed;
+  top: 0%;
+  right: -700px;
+  width: 90px;
+  height: 100vh;
+  overflow: hidden;
+  background-color: rgb(255, 255, 255);
+  z-index: 10;
+  transition: all 0.5s ease;
+  border-left: 2px solid #D7BD99;
+
+
+}
+
+.hamburgerbg.active{
+    position: fixed;
+    right: 0%;
+}
+
+.hamburgergbcontext{
+  display: flex;
+  justify-content: start;
+  height: 100%;
+  padding-top: 5rem;
+}
+
+.signupandsignin{
+  width: 500px;
+  max-width: 100%;
+  height: auto;
+  background-color: #D7BD99;
+  border-radius: 10px;
+  padding: 0.8rem;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  z-index: 10;
+  border: 2px solid rgb(255, 255, 255);
+}
+
+.signupandsignin.active{
+  display: block;
+}
+
+.signupandsignin .topcontext{
+ display: flex;
+}
+
+.signupandsignin .topcontext .context{
+  width: 100%;
+ display: flex;
+ gap: 2rem;
+ color: rgb(255, 255, 255)
+}
+
+.signupandsignin .topcontext .context p.active{
+ text-decoration: underline;
+ text-underline-offset: 6px;
+}
+
+.signupandsignin .topcontext .btnclose{
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  width: 1.5rem;
+  margin-top: -1rem;
+  cursor: pointer;
+}
+
+.inputfield{
+  display: flex;
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+  height: 40px;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 1rem;
+  border-radius: 10px;
+  padding-right: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.inputfield .icon{
+  width: 1.5rem
+}
+
+.inputfield .input{
+  width: 100%; 
+}
+
+
+.inputfield .input input{
+  width: 100%; 
+  height: 40px;
+  border: none;
+  outline: none;
+}
+
+.inputfield .input input::placeholder{
+ color: rgb(0, 0, 0, 0.5)
+}
+
+.title{
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.title h1{
+  text-align: center;
+  font-weight: bolder;
+  color: rgb(255, 255, 255);
+  font-size: 30px;
+}
+
+.forgetpassword{
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.forgetpassword p{
+  text-align: center;
+  font-weight: bolder;
+  color: rgb(255, 255, 255)
+}
+
+.btnSignin{
+display: flex;
+justify-content: end;
+}
+
+.btnSignin button{
+  width: 150px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  color:rgb(0, 0, 0, 0.5);
+  background-color: rgb(255, 255, 255);
+}
+
+
+.btnSignup{
+display: flex;
+justify-content: end;
+}
+
+.btnSignup button{
+  width: 150px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  color:rgb(0, 0, 0, 0.5);
+  background-color: rgb(255, 255, 255);
+}
+
+.error-border{
+  border: 2px solid #FF0000;
+}
+
+.profile{
+  width: 17rem;
+  height: 20rem;
+  background-color: #D7BD99;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 7%;
+  right: 8%;
+  z-index: 1000;
+  border-radius: 10px;
+}
+
+.profile .name{
+ color: rgb(255, 255, 255);
+ margin-top: 0.5rem;
+ font-size: 18px;
+}
+
+.profile .imgprofile{
+  width: 125px;
+  height: 125px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 100%;
+  margin-top: 1rem;
+}
+
+.imgprofile img{
+  width: 100%;
+}
+
+.profile .btnProfile{
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  width: 90%;
+  justify-content: space-around;
+  border: none;
+  border-radius: 10px;
+  height: 40px;
+}
+
+.profile .btnProfile p{
+  margin-top: 0.5rem;
+  color: rgb(0, 0, 0, 0.5)
+}
+
+.profile .btnProfile svg{
+  width: 25px;
+}
+
+
+.profile .btnLogout{
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  width: 90%;
+  justify-content: space-around;
+  border: none;
+  border-radius: 10px;
+  height: 40px;
+}
+
+.profile .btnLogout p{
+  margin-top: 0.5rem;
+  color: rgb(0, 0, 0, 0.5)
+}
+
+.profile .btnLogout svg{
+  width: 25px;
+  margin-top: -0.5rem;
+  margin-left: -0.5rem;
+}
+
+
+.profile-btngroup{
+  width: 100%;
+ display: flex;
+ align-items: center;
+ flex-direction: column;
+ gap: 0.5rem; 
+ position: absolute;
+ bottom: 3%;
+}
+
+@media screen and (max-width: 578.5px) {
+.profile{
+  top: 38%;
+  right: 8%;
+  position: fixed;
+}
+}
+
+.btn-viewpassword{
+ border: none; 
+ background-color: rgb(255, 255, 255);
+}
+
+.btn-viewpassword svg{
+  width: 30px;
+}
+
+.valid-alert h1{
+ font-size: 16px;
+ text-align: center;
+ color:#FF0000;
+ font-weight: bolder;
+}

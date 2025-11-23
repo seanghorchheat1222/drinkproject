@@ -1,0 +1,179 @@
+<header>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 col-md-6 col-sm-6">
+       <div class="logo">
+        <img src="../../../assets/images/logo.png">
+       </div>
+      </div>
+       <div class="col-lg-6 col-md-6 col-sm-6 d-flex justify-content-end">
+     <nav>
+     <ul>
+      <li routerLink="" style="cursor: pointer;">
+      <svg width="38" height="44" viewBox="0 0 38 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.7179 1.29062C20.538 -0.430315 17.462 -0.430312 15.2821 1.29063L2.28213 11.5538C0.840868 12.6916 0 14.4268 0 16.2631V37.418C0 40.6972 2.65831 43.3555 5.9375 43.3555C9.21669 43.3555 11.875 40.6972 11.875 37.418V31.8555C11.875 28.5418 14.5613 25.8555 17.875 25.8555H20.125C23.4387 25.8555 26.125 28.5418 26.125 31.8555V37.418C26.125 40.6972 28.7833 43.3555 32.0625 43.3555C35.3417 43.3555 38 40.6972 38 37.418V16.2631C38 14.4268 37.1591 12.6916 35.7179 11.5538L22.7179 1.29062Z" fill="#D7BD99"/>
+</svg>
+
+
+      </li>
+      <li routerLink="/cart" style="cursor: pointer;">
+      <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 64C19.6 64 16.04 67.6 16.04 72C16.04 76.4 19.6 80 24 80C28.4 80 32 76.4 32 72C32 67.6 28.4 64 24 64ZM0 0V8H8L22.4 38.36L17 48.16C16.36 49.28 16 50.6 16 52C16 56.4 19.6 60 24 60H72V52H25.68C25.12 52 24.68 51.56 24.68 51L24.8 50.52L28.4 44H58.2C61.2 44 63.84 42.36 65.2 39.88L79.52 13.92C79.84 13.36 80 12.68 80 12C80 9.8 78.2 8 76 8H16.84L13.08 0H0ZM64 64C59.6 64 56.04 67.6 56.04 72C56.04 76.4 59.6 80 64 80C68.4 80 72 76.4 72 72C72 67.6 68.4 64 64 64Z" fill="#D7BD99"/>
+</svg>
+
+
+      </li>
+      <li style="cursor: pointer;" (click)="toggleProfile()">
+        <svg width="45" height="40" viewBox="0 0 45 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M32 10C32 15.5228 27.5228 20 22 20C16.4772 20 12 15.5228 12 10C12 4.47715 16.4772 0 22 0C27.5228 0 32 4.47715 32 10Z" fill="#D7BD99"/>
+<rect y="26" width="45" height="14" rx="7" fill="#D7BD99"/>
+</svg>
+
+      </li>
+    </ul>
+     </nav>
+      </div>
+    </div>
+  </div>
+  <div class="hamburger" (click)="toggleMenu()" [ngClass]="{'active' : isMenuOpen}"> 
+   <span></span>
+   <span></span>
+   <span></span>
+  </div>
+
+  <div class="hamburgerbg" [ngClass]="{ 'active' : isMenuOpen }">
+    <div class="hamburgergbcontext">
+   <ul>
+      <li routerLink="" style="cursor: pointer;">
+      <svg width="38" height="44" viewBox="0 0 38 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.7179 1.29062C20.538 -0.430315 17.462 -0.430312 15.2821 1.29063L2.28213 11.5538C0.840868 12.6916 0 14.4268 0 16.2631V37.418C0 40.6972 2.65831 43.3555 5.9375 43.3555C9.21669 43.3555 11.875 40.6972 11.875 37.418V31.8555C11.875 28.5418 14.5613 25.8555 17.875 25.8555H20.125C23.4387 25.8555 26.125 28.5418 26.125 31.8555V37.418C26.125 40.6972 28.7833 43.3555 32.0625 43.3555C35.3417 43.3555 38 40.6972 38 37.418V16.2631C38 14.4268 37.1591 12.6916 35.7179 11.5538L22.7179 1.29062Z" fill="#D7BD99"/>
+</svg>
+
+
+      </li>
+
+       <li routerLink="/cart" style="cursor: pointer;">
+   <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 64C19.6 64 16.04 67.6 16.04 72C16.04 76.4 19.6 80 24 80C28.4 80 32 76.4 32 72C32 67.6 28.4 64 24 64ZM0 0V8H8L22.4 38.36L17 48.16C16.36 49.28 16 50.6 16 52C16 56.4 19.6 60 24 60H72V52H25.68C25.12 52 24.68 51.56 24.68 51L24.8 50.52L28.4 44H58.2C61.2 44 63.84 42.36 65.2 39.88L79.52 13.92C79.84 13.36 80 12.68 80 12C80 9.8 78.2 8 76 8H16.84L13.08 0H0ZM64 64C59.6 64 56.04 67.6 56.04 72C56.04 76.4 59.6 80 64 80C68.4 80 72 76.4 72 72C72 67.6 68.4 64 64 64Z" fill="#D7BD99"/>
+</svg>
+
+      </li>
+      <li style="cursor: pointer;"  (click)="toggleProfile()" >
+        <svg width="45" height="40" viewBox="0 0 45 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M32 10C32 15.5228 27.5228 20 22 20C16.4772 20 12 15.5228 12 10C12 4.47715 16.4772 0 22 0C27.5228 0 32 4.47715 32 10Z" fill="#D7BD99"/>
+<rect y="26" width="45" height="14" rx="7" fill="#D7BD99"/>
+</svg>
+      </li>
+   </ul>
+    </div>
+  </div>
+
+  
+ <div *ngIf="isProfileOpen" class="signupandsignin" [ngClass]="{'active' : isProfileOpen}">
+  <div class="topcontext">
+  <div class="context">
+    <p style="cursor: pointer;" (click)="isSignin()" [ngClass]="{'active' : isSignIn}">Sign in</p>
+    <p style="cursor: pointer;" (click)="isSignUp()" [ngClass]="{ 'active' : !isSignIn }" >Sign up</p>
+  </div>
+  <div class="btnclose" (click)="toggleProfile()">
+    <svg  viewBox="0 0 38 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="4.17188" width="5.89649" height="46.0969" rx="2.94824" transform="rotate(-45 1 4.17188)" fill="white"/>
+<rect x="4.16943" y="36.7695" width="5.89649" height="46.0969" rx="2.94824" transform="rotate(-135 4.16943 36.7695)" fill="white"/>
+</svg>
+  </div>
+  </div>
+  <div class="title" *ngIf="isSignIn">
+   <h1>Hello, Welcome Back!</h1>
+  </div>
+
+  <div class="title" *ngIf="!isSignIn">
+   <h1>Hello, Welcome to Thirsty!</h1>
+  </div>
+  
+  <div class="valid-alert" *ngIf="isValidatelert">
+    <h1>Invalid input field!</h1>
+  </div>
+
+   <div class="valid-alert" *ngIf="isInvalidUsernameorpassword">
+    <h1>Invalid username or password!</h1>
+  </div>
+
+<div class="inputfield" >
+<div class="icon"><svg viewBox="0 0 45 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M32 10C32 15.5228 27.5228 20 22 20C16.4772 20 12 15.5228 12 10C12 4.47715 16.4772 0 22 0C27.5228 0 32 4.47715 32 10Z" fill="#D7BD99"/>
+<rect y="26" width="45" height="14" rx="7" fill="#D7BD99"/>
+</svg>
+</div>
+<div class="input"><input placeholder="username" autocomplete="off" [(ngModel)]="username" name="name" ></div>
+</div>
+<div class="inputfield" *ngIf="!isSignIn">
+<div class="icon"><svg viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.89917 19.1504C12.4392 26.1075 18.1425 31.7862 25.0996 35.3508L30.5079 29.9425C31.1717 29.2787 32.155 29.0575 33.0154 29.3525C35.7687 30.2621 38.7433 30.7537 41.7917 30.7537C43.1437 30.7537 44.25 31.86 44.25 33.2121V41.7917C44.25 43.1437 43.1437 44.25 41.7917 44.25C18.7079 44.25 0 25.5421 0 2.45833C0 1.10625 1.10625 0 2.45833 0H11.0625C12.4146 0 13.5208 1.10625 13.5208 2.45833C13.5208 5.53125 14.0125 8.48125 14.9221 11.2346C15.1925 12.095 14.9958 13.0538 14.3075 13.7421L8.89917 19.1504Z" fill="#D7BD99"/>
+</svg>
+</div> 
+<div class="input"><input name="phone" [(ngModel)]="phone" placeholder="phone"></div> 
+</div>
+<div class="inputfield">
+<div class="icon"><svg  viewBox="0 0 35 47" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="15" width="35" height="32" rx="5" fill="#D7BD99"/>
+<path d="M17.5 2.5C23.7598 2.5 28.5 7.15485 28.5 12.5C28.5 17.8452 23.7598 22.5 17.5 22.5C11.2402 22.5 6.5 17.8452 6.5 12.5C6.5 7.15485 11.2402 2.5 17.5 2.5Z" stroke="#D7BD99" stroke-width="5"/>
+</svg>
+</div> 
+<div class="input" ><input [type]="showPassword ? 'text' : 'password'" name="password" [(ngModel)]="password" placeholder="password"></div>
+<button (click)="togglePassword()" class="btn-viewpassword"><svg viewBox="0 0 55 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M27.5 0C15 0 4.325 6.9975 0 16.875C4.325 26.7525 15 33.75 27.5 33.75C40 33.75 50.675 26.7525 55 16.875C50.675 6.9975 40 0 27.5 0ZM27.5 28.125C20.6 28.125 15 23.085 15 16.875C15 10.665 20.6 5.625 27.5 5.625C34.4 5.625 40 10.665 40 16.875C40 23.085 34.4 28.125 27.5 28.125ZM27.5 10.125C23.35 10.125 20 13.14 20 16.875C20 20.61 23.35 23.625 27.5 23.625C31.65 23.625 35 20.61 35 16.875C35 13.14 31.65 10.125 27.5 10.125Z" fill="#D7BD99"/>
+</svg></button>
+</div>
+<div class="inputfield" *ngIf="!isSignIn" >
+<div class="icon"><svg  viewBox="0 0 35 47" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="15" width="35" height="32" rx="5" fill="#D7BD99"/>
+<path d="M17.5 2.5C23.7598 2.5 28.5 7.15485 28.5 12.5C28.5 17.8452 23.7598 22.5 17.5 22.5C11.2402 22.5 6.5 17.8452 6.5 12.5C6.5 7.15485 11.2402 2.5 17.5 2.5Z" stroke="#D7BD99" stroke-width="5"/>
+</svg>
+</div> 
+<div class="input" ><input [type]="showPassword ? 'text' : 'password'" name="password" autocomplete="off" placeholder="comfirm password" [(ngModel)]="isComfirmpassword"  ></div>
+<button (click)="togglePassword()" class="btn-viewpassword"><svg viewBox="0 0 55 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M27.5 0C15 0 4.325 6.9975 0 16.875C4.325 26.7525 15 33.75 27.5 33.75C40 33.75 50.675 26.7525 55 16.875C50.675 6.9975 40 0 27.5 0ZM27.5 28.125C20.6 28.125 15 23.085 15 16.875C15 10.665 20.6 5.625 27.5 5.625C34.4 5.625 40 10.665 40 16.875C40 23.085 34.4 28.125 27.5 28.125ZM27.5 10.125C23.35 10.125 20 13.14 20 16.875C20 20.61 23.35 23.625 27.5 23.625C31.65 23.625 35 20.61 35 16.875C35 13.14 31.65 10.125 27.5 10.125Z" fill="#D7BD99"/>
+</svg></button>
+
+</div>
+
+<div class="inputfield" *ngIf="!isSignIn">
+<div class="icon"><svg viewBox="0 0 34 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.9167 0C7.56417 0 0 7.56417 0 16.9167C0 29.6042 16.9167 48.3333 16.9167 48.3333C16.9167 48.3333 33.8333 29.6042 33.8333 16.9167C33.8333 7.56417 26.2692 0 16.9167 0ZM16.9167 22.9583C13.5817 22.9583 10.875 20.2517 10.875 16.9167C10.875 13.5817 13.5817 10.875 16.9167 10.875C20.2517 10.875 22.9583 13.5817 22.9583 16.9167C22.9583 20.2517 20.2517 22.9583 16.9167 22.9583Z" fill="#D7BD99"/>
+</svg>
+</div> 
+<div class="input" ><input name="location" [(ngModel)]="location"  placeholder="location"></div>
+</div>
+<div class="forgetpassword" *ngIf="isSignIn" style="cursor: pointer;">
+  <p>Forget Password?</p>
+</div>
+<div class="btnSignin" *ngIf="isSignIn">
+  <button (click)="signIn()">Sign In</button>
+</div>
+<div class="btnSignup" *ngIf="!isSignIn"> 
+  <button (click)="signUp()">Sign Up</button>
+</div>
+ </div>
+
+
+ <div class="profile" *ngIf="isSignIn && isProfileOpenActive">
+     <div class="imgprofile">
+      <img>
+     </div>
+     <p class="name">{{name}}</p>
+   <div class="profile-btngroup">
+ <button (click)="onViewProfile()" class="btnProfile"><svg viewBox="0 0 45 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M32 10C32 15.5228 27.5228 20 22 20C16.4772 20 12 15.5228 12 10C12 4.47715 16.4772 0 22 0C27.5228 0 32 4.47715 32 10Z" fill="#D7BD99"/>
+<rect y="26" width="45" height="14" rx="7" fill="#D7BD99"/>
+</svg><p>View Profile</p></button>
+
+<button (click)="logout()" class="btnLogout" ><svg width="70" height="54" viewBox="0 0 70 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="28" y="23" width="42" height="9" rx="4.5" fill="#D7BD99"/>
+<path d="M3.55935 29.466C1.83733 28.2729 1.83732 25.7271 3.55934 24.534L29.0415 6.87945C31.0311 5.50102 33.75 6.92497 33.75 9.34543L33.75 44.6546C33.75 47.075 31.0311 48.499 29.0415 47.1206L3.55935 29.466Z" fill="#D7BD99"/>
+</svg>
+<p>Log out</p></button>
+   </div>
+ </div>
+
+</header>
+

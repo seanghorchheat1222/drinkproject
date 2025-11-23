@@ -1,0 +1,122 @@
+:root{
+  color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  color: #D7BD99
+}
+
+.btnBack{
+  width: 120px;
+  background-color: #D7BD99;
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  margin-bottom: 1.0rem;
+}
+
+.cards{
+  background-color: #D7BD99;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  position: relative;
+  margin-bottom: 6.8rem;
+}
+
+.detailimg img{
+  width: 100%;
+  border-radius: 10px 0px 0px 10px;
+}
+
+.detailcontext{
+  margin-top: 1rem;
+}
+
+.detailcontext p:nth-child(1){
+  font-size: 1rem !important;
+}
+
+.detailcontext h6{
+  font-size: 1.5rem;
+  font-weight: bolder;
+  margin-bottom: 2rem;
+}
+
+.btnQuantity{
+  display: flex;
+  gap: 0.5rem
+}
+
+.btnPrev{
+  background-color: rgb(255, 255, 255);
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+  cursor: pointer;
+  border: none;
+}
+
+.lblQuantity{
+  background-color: rgb(255, 255, 255);
+  width: 70px;
+  height: 35px;
+  text-align: center;
+  border-radius: 10px;
+  color:#D7BD99;
+  font-size: 1.5rem;
+}
+
+.lblQuantity p{
+  margin-top: -0.1rem;
+}
+
+.btnNext{
+  background-color: rgb(255, 255, 255);
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+  cursor: pointer;
+    border: none;
+}
+
+.btnCart{
+  background-color: rgb(255, 255, 255);
+  width: 100px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 10px;
+}
+
+.btnCart svg{
+  width: 70px;
+}
+
+.groupbuttondetail{
+  display: flex;
+  gap: 1rem;
+  position: absolute;
+  bottom: 3%;
+}
+
+@media screen and (max-width: 767.5px){
+ .groupbuttondetail{
+  position: static;
+  padding: 1rem;
+}
+
+
+.detailcontext{
+  padding: 1rem;
+}
+
+.detailimg img{
+  border-radius: 10px 10px 0px 0px;
+}
+}
